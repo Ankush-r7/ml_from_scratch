@@ -1,0 +1,3 @@
+# keep empty for now or later add:
+numpy
+matplotlib
